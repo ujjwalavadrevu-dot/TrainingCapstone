@@ -1,0 +1,42 @@
+{
+ "mcpServers": {
+    "enterprise-knowledge-assistant": {
+      "command": "C:\\Users\\Trainer-1\\Desktop\\Claude-RealWorld\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\Trainer-1\\Desktop\\Claude-RealWorld\\mcp_server\\server.py"
+      ]
+    },
+    "incident-investigation": {
+      "command": "C:\\Users\\Trainer-1\\Desktop\\Claude-RealWorld\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\Trainer-1\\Desktop\\Claude_Capstone_UV\\mcp_server\\server.py"
+      ]
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\Trainer-1\\Claude",
+  "preferences": {
+    "coworkScheduledTasksEnabled": true,
+    "ccdScheduledTasksEnabled": true,
+    "sidebarMode": "chat",
+    "bypassPermissionsGateByAccount": {
+      "8df31f6c-0ecd-466e-9134-6bc61600b9b4": false,
+      "245cdd7f-2d54-4800-8fd6-88485914181d": true
+    },
+    "coworkWebSearchEnabled": false,
+    "coworkModelAutoFallbackByAccount": {
+      "245cdd7f-2d54-4800-8fd6-88485914181d": true
+    },
+    "remoteToolsDeviceName": "desktop-bo7rkuv",
+    "epitaxyPrefs": {
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "customGroupAssignments": {},
+        "customGroupOrder": {}
+      }
+    },
+    "coworkHipaaRestricted": false
+  }
+}
